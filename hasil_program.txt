@@ -1,0 +1,81 @@
+
+========== SISTEM KASIR ==========
+1. Lihat daftar produk
+2. Tambah produk ke keranjang
+3. Lihat total belanja
+4. Bayar dan cetak struk
+0. Keluar
+Pilih menu: 
+========== DAFTAR PRODUK ==========
+P01 | Roti Bakar (Makanan) - Rp12.000
+P02 | Nasi Goreng (Makanan) - Rp15.000
+P03 | Kentang Goreng (Makanan) - Rp10.000
+P04 | Air Mineral (Minuman) - Rp5.000
+P05 | Es Teh (Minuman) - Rp6.000
+P06 | Jus Jeruk (Minuman) - Rp10.000
+
+========== SISTEM KASIR ==========
+1. Lihat daftar produk
+2. Tambah produk ke keranjang
+3. Lihat total belanja
+4. Bayar dan cetak struk
+0. Keluar
+Pilih menu: 
+========== DAFTAR PRODUK ==========
+P01 | Roti Bakar (Makanan) - Rp12.000
+P02 | Nasi Goreng (Makanan) - Rp15.000
+P03 | Kentang Goreng (Makanan) - Rp10.000
+P04 | Air Mineral (Minuman) - Rp5.000
+P05 | Es Teh (Minuman) - Rp6.000
+P06 | Jus Jeruk (Minuman) - Rp10.000
+
+Masukkan kode produk: Masukkan jumlah: Roti Bakar berhasil ditambahkan.
+
+========== SISTEM KASIR ==========
+1. Lihat daftar produk
+2. Tambah produk ke keranjang
+3. Lihat total belanja
+4. Bayar dan cetak struk
+0. Keluar
+Pilih menu: 
+========== DAFTAR PRODUK ==========
+P01 | Roti Bakar (Makanan) - Rp12.000
+P02 | Nasi Goreng (Makanan) - Rp15.000
+P03 | Kentang Goreng (Makanan) - Rp10.000
+P04 | Air Mineral (Minuman) - Rp5.000
+P05 | Es Teh (Minuman) - Rp6.000
+P06 | Jus Jeruk (Minuman) - Rp10.000
+
+Masukkan kode produk: Masukkan jumlah: Es Teh berhasil ditambahkan.
+
+========== SISTEM KASIR ==========
+1. Lihat daftar produk
+2. Tambah produk ke keranjang
+3. Lihat total belanja
+4. Bayar dan cetak struk
+0. Keluar
+Pilih menu: Total belanja: Rp30.000
+
+========== SISTEM KASIR ==========
+1. Lihat daftar produk
+2. Tambah produk ke keranjang
+3. Lihat total belanja
+4. Bayar dan cetak struk
+0. Keluar
+Pilih menu: Total yang harus dibayar: Rp30.000
+Masukkan uang pembayaran: Rp
+======================================
+            TOKO MAJU JAYA            
+                 STRUK PEMBELIAN
+======================================
+Roti Bakar           2 x Rp 12.000
+Subtotal            Rp        24.000
+Es Teh               1 x Rp  6.000
+Subtotal            Rp         6.000
+--------------------------------------
+Total               Rp        30.000
+Bayar               Rp        40.000
+Kembalian           Rp        10.000
+======================================
+       Terima kasih telah berbelanja!
+======================================
